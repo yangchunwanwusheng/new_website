@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的日记小站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌸 我们的小站</h1>
+            <p class="subtitle">记录成长的每一个瞬间</p>
+        </header>
+
+        <main>
+            <section class="welcome">
+                <h2>欢迎来到我们的小站</h2>
+                <p>这是一个特别的地方，用来记录我们一起学习的美好时光。</p>
+                <p>在这里，每一行代码都承载着温暖，每一次提交都是成长的见证。</p>
+            </section>
+
+            <section class="daily-quote">
+                <h3>✨ 每日一句</h3>
+                <p id="quote-text">点击下方按钮，获取今日份的鼓励～</p>
+                <button id="quote-btn" onclick="showDailyQuote()">获取鼓励 💫</button>
+            </section>
+
+            <section class="mood-tracker">
+                <h3>💭 今日心情</h3>
+                <button id="mood-btn" onclick="showMood()">记录心情 🎭</button>
+                <p id="mood-text"></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>🌟 为正在学习变厉害的你准备 🌟</p>
+            <p class="footer-note">让我们一起在代码的世界里慢慢成长～</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
